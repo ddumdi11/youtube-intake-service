@@ -73,6 +73,12 @@ python build.py
 
 Erzeugt per PyInstaller einen One-File-Build im Ordner `dist/`.
 
+## Clients
+
+- [youtube-intake-comet-extension](https://github.com/ddumdi11/youtube-intake-comet-extension) —
+  Browser-Extension (Comet/Chromium, Manifest V3): sammelt offene YouTube-Tabs ein,
+  schickt sie an diesen Dienst und speichert das Markdown im Obsidian-Vault.
+
 ## Unterstützen
 
 Wenn dir dieses Projekt Zeit gespart hat, kannst du mir gern

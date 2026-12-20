@@ -117,6 +117,12 @@ python build.py
 
 The script runs PyInstaller for a one-file build; the result lands in `dist/`.
 
+## Clients
+
+- [youtube-intake-comet-extension](https://github.com/ddumdi11/youtube-intake-comet-extension) —
+  browser extension (Comet/Chromium, Manifest V3) that collects open YouTube tabs,
+  sends them to this service and saves the returned Markdown into an Obsidian vault.
+
 ## Support
 
 If this project saved you time, you can
